@@ -1,0 +1,4 @@
+npm create vite@latest pathfinding-visualizer -- --template react-ts
+
+npm install -D tailwindcss@3 postcss autoprefixer
+npx tailwindcss init -p
